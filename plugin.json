@@ -1,0 +1,17 @@
+{
+  "name": "sec-graphql-dos-introspection-lock",
+  "displayName": "Securing GraphQL APIs Against Depth/Cost DoS and Introspection Leaks (Bảo mật GraphQL API chống DoS độ sâu và lộ Introspection)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-graphql-dos-introspection-lock",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Securing GraphQL APIs Against Depth/Cost DoS and Introspection Leaks | Bảo mật GraphQL API chống DoS độ sâu và lộ Introspection - Gia cố máy chủ GraphQL chống truy vấn lồng sâu gây",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-graphql-dos-introspection-lock (Bảo mật GraphQL API chống DoS độ sâu và lộ Introspection) to my current task",
+    "Validate inputs and checklist for sec-graphql-dos-introspection-lock"
+  ]
+}
